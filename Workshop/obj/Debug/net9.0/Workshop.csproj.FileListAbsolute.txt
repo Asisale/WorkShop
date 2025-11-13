@@ -1,0 +1,14 @@
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\Workshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\Workshop.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\Workshop.AssemblyInfo.cs
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\Workshop.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\bin\Debug\net9.0\Workshop.exe
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\bin\Debug\net9.0\Workshop.deps.json
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\bin\Debug\net9.0\Workshop.runtimeconfig.json
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\bin\Debug\net9.0\Workshop.dll
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\bin\Debug\net9.0\Workshop.pdb
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\Workshop.dll
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\refint\Workshop.dll
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\Workshop.pdb
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\Workshop.genruntimeconfig.cache
+C:\Users\user\OneDrive\Desktop\work 3\Workshop\Workshop\obj\Debug\net9.0\ref\Workshop.dll
